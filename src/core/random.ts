@@ -1,6 +1,5 @@
 // SplitMix64 o stałym przyroście, na podstawie implementacji S. Vigny:
 // https://prng.di.unimi.it/splitmix64.c (public domain).
-// Stan jest wartością, nigdy ukrytą zmienną ani mutowalnym obiektem.
 export type Rng = bigint;
 export type RandomResult<T> = readonly [value: T, nextState: Rng];
 
